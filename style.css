@@ -1,0 +1,30 @@
+.nav-item:hover{
+    background-color: rgba(255,255,255,0.5);
+}
+#home{
+    height: 90vh;
+    background-image: url('https://t4.ftcdn.net/jpg/07/08/47/75/360_F_708477508_DNkzRIsNFgibgCJ6KoTgJjjRZNJD4mb4.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.pg-text{
+    backdrop-filter:blur(10px);
+    text-shadow: 5px 5px 5px black;
+}
+.services{
+    height: 60vh;
+    background-image: url('https://th.bing.com/th/id/R.39bd85ccce948909803868621a2cc050?rik=Sm0Vu8hXHf5mJw&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f06%2fHD-Nature-Backgrounds-Images-Download.jpg&ehk=BUfEe8Tl1kYxxNDDlFxMCRKKjwKA64sKN7i%2biRuJ6r4%3d&risl=1&pid=ImgRaw&r=0');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contact{
+    height: 100vh;
+    background-image: url('https://t4.ftcdn.net/jpg/07/08/47/75/360_F_708477508_DNkzRIsNFgibgCJ6KoTgJjjRZNJD4mb4.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.form-control{
+    background-color: rgba(255,255,255,0.5);
+}
